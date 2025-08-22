@@ -3,7 +3,6 @@
 ***
 
 <details>
-<summary>How do I dropdown?</summary>
-<br>
-This is how you dropdown.
+<summary>[Workstations]()</summary>
+<br> [Drying Rack]()
 </details>
