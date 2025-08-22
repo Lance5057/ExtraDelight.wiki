@@ -3,11 +3,10 @@
 
 > Brief Description
 
-<div id="recipe">
+<div style="position: relative; width: 300px; height: auto;">
 
- <div id="top" style="right: 5px; top: 485px; position: absolute"> <img src="https://raw.githubusercontent.com/Lance5057/ExtraDelight/refs/heads/1.21/src/main/resources/assets/extradelight/textures/item/creamed_corn.png"> </div >
-
- <div id="top" style="left: 5px; top: -40px; position: absolute"><img src="https://raw.githubusercontent.com/Lance5057/ExtraDelight/refs/heads/1.21/src/main/resources/assets/extradelight/textures/item/creamed_corn.png"> </div >
+  <img src="https://raw.githubusercontent.com/Lance5057/ExtraDelight/refs/heads/1.21/src/main/resources/assets/extradelight/textures/gui/chiller.png"  style="width: 100%; display: block;">
+  <img src="https://raw.githubusercontent.com/Lance5057/ExtraDelight/refs/heads/1.21/src/main/resources/assets/extradelight/textures/gui/chiller.png" style="position: absolute; top: 0; left: 0; width: 100%; pointer-events: none;">
 
 </div>
 
