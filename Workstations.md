@@ -1,0 +1,1 @@
+Extra Delight adds 10 new custom workstations.
