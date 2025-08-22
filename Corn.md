@@ -6,8 +6,8 @@ Brief description.
 
 ### Location
 
-Outside prolly.
+> Outside prolly.
 
 ### Used In
 
-List of food links
+> List of food links
