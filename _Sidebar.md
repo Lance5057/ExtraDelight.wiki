@@ -9,3 +9,19 @@
 </ul> 
 
 </details>
+
+<details>
+<summary> <a href="https://github.com/Lance5057/ExtraDelight/wiki/Crops">Crops</a> </summary>
+ <ul>
+  <li><a href="https://github.com/Lance5057/ExtraDelight/wiki/Corn">Corn</a></li>
+</ul> 
+
+</details>
+
+<details>
+<summary> <a href="https://github.com/Lance5057/ExtraDelight/wiki/Foods">Foods</a> </summary>
+ <ul>
+  <li><a href="https://github.com/Lance5057/ExtraDelight/wiki/Creamed-Corn">Creamed Corn</a></li>
+</ul> 
+
+</details>
