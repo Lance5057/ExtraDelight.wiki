@@ -3,6 +3,6 @@
 ***
 
 <details>
-<summary>[Workstations]()</summary>
-<br> [Drying Rack]()
+<summary>[Workstations](https://github.com/Lance5057/ExtraDelight/wiki/Workstations)</summary>
+* [Drying Rack](https://github.com/Lance5057/ExtraDelight/wiki/Drying-Rack)
 </details>
