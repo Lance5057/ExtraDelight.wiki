@@ -1,1 +1,1 @@
-Welcome to the ExtraDelight wiki!
+[ExtraDelight](https://github.com/Lance5057/ExtraDelight/wiki)
