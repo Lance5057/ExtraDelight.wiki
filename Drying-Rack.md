@@ -1,0 +1,1 @@
+Gotta get dry! Make snacks like jerky or dried fruit, or dry ingredients so they can be ground into powder.
