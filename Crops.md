@@ -4,7 +4,7 @@ Extra Delight currently adds:
   * [Corn](Corn)
   * Cucumber
   * Garlic
-  * Ginger
+  * [Ginger](Ginger)
   * Mallow
   * Peanut
   * Soybean
