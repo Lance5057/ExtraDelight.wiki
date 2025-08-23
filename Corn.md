@@ -12,3 +12,5 @@ Found in any biome tagged as "PLAINS"
 ### Used In
 
 * [Creamed Corn](Creamed-Corn)
+
+Just be careful running through the corn fields in the spooky season, you hear?
