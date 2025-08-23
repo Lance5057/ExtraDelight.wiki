@@ -9,7 +9,7 @@ Extra Delight currently adds:
   * [Peanut](Peanut)
   * Soybean
 * 2 bushes/non-farmland plants
-  * Coffee
+  * [Coffee](Coffee)
   * [Mint](Mint)
 * 7 food-bearing trees
   * [Apple](Apple-Tree)
