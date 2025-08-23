@@ -6,6 +6,9 @@ A two-block high crop used in a wide array of foods and even blocks.
 
 Found in any biome tagged as "PLAINS"
 
+### Added in
+1.1
+
 ### Used In
 
 * [Creamed Corn](Creamed-Corn)
