@@ -29,11 +29,20 @@ Found in any biome tagged as "PLAINS"
     * Corn Cob Pipe
   * Corn
     * Corn Flakes
-    * Corn Sack
+      * Bowl of Corn Flakes
     * Cooked Corn
-    * [Creamed Corn](Creamed-Corn)
+      * Cornbread
+    * Corn Sack
     * Cornmeal
+      * Chili and Cheese Cornbread Muffin
+      * Corn Pudding
+      * Cornbread
+      * Cornmeal Sack
+    * [Creamed Corn](Creamed-Corn)
     * Pamonha
     * Popcorn
+      * Caramel Popcorn
+
+And any recipes using the Vegetable or Seeds tags.
 
 Just be careful running through the corn fields in the spooky season, you hear?
