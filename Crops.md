@@ -1,7 +1,7 @@
 Extra Delight currently adds:
 * 8 regular crops
   * Chili
-  * [Corn](https://github.com/Lance5057/ExtraDelight/wiki/Corn)
+  * [Corn](Corn)
   * Cucumber
   * Garlic
   * Ginger
