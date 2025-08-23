@@ -1,13 +1,12 @@
 # Corn
+ <img align="right" width="640" height="379" src="https://github.com/user-attachments/assets/fe61f9a4-93cf-4f9b-a01f-e4725f483b55" alt="A cluster of Wild Corn in a Plains biome"/>
 
-<img align="right" src="https://raw.githubusercontent.com/wiki/Lance5057/ExtraDelight/default_image.png">
-
-> Brief description.
+A two-block high crop used in a wide array of foods and even blocks.
 
 ### Location
 
-> Outside prolly.
+Found in any biome tagged as "PLAINS"
 
 ### Used In
 
-> List of food links
+* [Cooked Corn](Cooked-Corn)
