@@ -33,6 +33,7 @@
 <details>
  <summary><a href="Aesthetic-Blocks">Aesthetic Blocks</a></summary>
  <ul>
+  <li><a href="Wallpaper">Wallpaper</a></li>
   <li><a href="Cabinets">Cabinets</a></li>
  </ul> 
 </details>
