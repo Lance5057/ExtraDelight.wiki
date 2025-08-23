@@ -2,7 +2,7 @@
 A tree specifically for acquiring Apples.
 
 ### Location
-Found in any biome tagged as FOREST
+Found in any biome tagged as "FOREST"
 
 ### Added in
 2.2
