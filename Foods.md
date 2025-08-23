@@ -1,4 +1,5 @@
-A mighty 101 (assuming you have Butchercraft) feasts can grace your banquet table. All so nice to look at, and most with guilty traces left behind…  
+A mighty 101 (assuming you have Butchercraft) feasts can grace your banquet table.  
+All so nice to look at, and most with guilty traces left behind…  
 132 savory Meals  
 Fried foods, salads, pasta, burgers, breakfast cereals.  
 108 sweet, sweet Desserts  
