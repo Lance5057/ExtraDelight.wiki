@@ -1,5 +1,5 @@
 * Wallpaper - Comes in all 16 colours, and can have a wooden molding which can then be placed at the top or bottom of the block.
-Spice Racks - Cute little shelves which have 4 inventory slots. They can be crafted in their “filled” variant to display some decorative jars, or “unfilled” to display the items stored.
+* Spice Racks - Cute little shelves which have 4 inventory slots. They can be crafted in their “filled” variant to display some decorative jars, or “unfilled” to display the items stored.
 * Half Cabinets - Like the FD cabinets but only half as deep! Great for using as overhead cabinets, and can sneakily store just as much as their full-size siblings…
 * Knife Blocks - Visually store up to 4 knives (including Butchercraft ones!)
 * Step Stools - A handy step up. Acts like a slab in that you will automatically step up onto it.
