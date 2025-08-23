@@ -18,6 +18,6 @@ Extra Delight currently adds:
   * Hazelnut
   * Lemon
   * Lime
-  * Orange
+  * [Orange](Orange-Tree)
 
 They are all added via biome tag so can potentially appear in modded biomes as well.
