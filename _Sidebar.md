@@ -1,7 +1,5 @@
 # [ExtraDelight](https://github.com/Lance5057/ExtraDelight/wiki)
 
-***
-
 <details>
  <summary><a href="../wiki/Workstations">Workstations</a></summary>
  <ul>
