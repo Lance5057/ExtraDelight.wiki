@@ -13,7 +13,7 @@ Extra Delight currently adds:
   * [Mint](Mint)
 * 7 food-bearing trees
   * [Apple](Apple-Tree)
-  * Cinnamon
+  * [Cinnamon](Cinnamon-Tree)
   * Grapefruit
   * Hazelnut
   * Lemon
