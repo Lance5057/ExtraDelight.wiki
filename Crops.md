@@ -1,6 +1,6 @@
 Extra Delight currently adds:
 * 8 regular crops
-  * Chili
+  * [Chili](Chili)
   * [Corn](Corn)
   * Cucumber
   * Garlic
