@@ -2,6 +2,8 @@
 
 A two-block high crop used in a wide array of foods and even blocks.
 
+Right-clicking on a mature Corn plant will harvest _Unshucked Corn_ (and a few Corn seeds to keep Right-Click Harvest mods and Villagers happy) which can then be "shucked" by holding down right-click to gain a _Corn on the Cob_ and a couple each of _Corn Husk_ and _Corn Silk_.
+
 ### Location
 
 Found in any biome tagged as "PLAINS"
