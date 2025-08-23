@@ -13,7 +13,7 @@ Shift + Right Click in order to remove items either before or after drying them.
 * Green Coffee
 * Jerky
 <img align="right" width="200" height="auto" alt="image" src="https://github.com/user-attachments/assets/323432f8-4ab4-49f3-bf5d-18520dc56742" />
-As well as giving a fuel-free option for the vanilla Dried Kelp, and for drying Sponges.
-
-**NB:** If you are wearing a shield you will be unable to get items off the Drying Rack in the same way you cannot wear a Shield and open a door while crouching.
+<p>As well as giving a fuel-free option for the vanilla Dried Kelp, and for drying Sponges.</p>
+<br />
+<p><b>NB:</b> If you are wearing a shield you will be unable to get items off the Drying Rack in the same way you cannot wear a Shield and open a door while crouching.</p>
 
