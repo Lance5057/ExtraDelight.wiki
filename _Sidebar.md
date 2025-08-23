@@ -17,6 +17,7 @@
   <li><a href="Corn">Corn</a></li>
   <li><a href="Ginger">Ginger</a></li>
   <li><a href="Grapefruit-Tree">Grapefruit</a></li>
+  <li><a href="Hazelnut-Tree">Hazelnut</a></li>
   <li><a href="Lemon-Tree">Lemon</a></li>
   <li><a href="Lime-Tree">Lime</a></li>
   <li><a href="Mint">Mint</a></li>
