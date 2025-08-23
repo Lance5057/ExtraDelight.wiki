@@ -3,16 +3,16 @@
 ***
 
 <details>
- <summary><a href="https://github.com/Lance5057/ExtraDelight/wiki/Workstations">Workstations</a></summary>
+ <summary><a href="../Workstations">Workstations</a></summary>
  <ul>
-  <li><a href="https://github.com/Lance5057/ExtraDelight/wiki/Drying-Rack">Drying Rack</a></li>
+  <li><a href="../Drying-Rack">Drying Rack</a></li>
  </ul> 
 </details>
 
 <details>
- <summary><a href="https://github.com/Lance5057/ExtraDelight/wiki/Crops">Crops</a></summary>
+ <summary><a href="../Crops">Crops</a></summary>
  <ul>
-  <li><a href="https://github.com/Lance5057/ExtraDelight/wiki/Corn">Corn</a></li>
+  <li><a href="../Corn">Corn</a></li>
  </ul> 
 </details>
 
