@@ -1,0 +1,8 @@
+<img align="right" width="640" height="auto" alt="2025-08-23_23 05 22" src="https://github.com/user-attachments/assets/55db7aeb-fc27-4e77-84cc-3e7ab8239510" />
+A tree specifically for acquiring Apples.
+
+### Location
+Found in any biome tagged as FOREST
+
+### Added in
+2.2
