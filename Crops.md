@@ -15,7 +15,7 @@ Extra Delight currently adds:
   * [Apple](Apple-Tree)
   * [Cinnamon](Cinnamon-Tree)
   * [Grapefruit](Grapefruit-Tree)
-  * Hazelnut
+  * [Hazelnut](Hazelnut-Tree)
   * [Lemon](Lemon-Tree)
   * [Lime](Lime-Tree)
   * [Orange](Orange-Tree)
