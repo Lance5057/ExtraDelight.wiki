@@ -24,6 +24,8 @@ Found in any biome tagged as "PLAINS"
   * Tea
 * Corn on the Cob
   * Grilled Corn on the Cob
+  * Corn Crate
+  * Hanging Corn
   * Corn Cob
     * Corn Cob Bundle
     * Corn Cob Pipe
