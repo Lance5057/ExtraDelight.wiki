@@ -9,4 +9,4 @@ Found in any biome tagged as "PLAINS"
 
 ### Used In
 
-* [Cooked Corn](Cooked-Corn)
+* [Creamed Corn](Creamed-Corn)
