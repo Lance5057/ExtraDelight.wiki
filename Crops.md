@@ -7,7 +7,7 @@ Extra Delight currently adds:
   * [Ginger](Ginger)
   * [Mallow](Mallow)
   * [Peanut](Peanut)
-  * Soybean
+  * [Soybean](Soybeans)
 * 2 bushes/non-farmland plants
   * [Coffee](Coffee)
   * [Mint](Mint)
