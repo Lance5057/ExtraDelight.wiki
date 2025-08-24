@@ -25,6 +25,7 @@
   <li><a href="Mint">Mint</a></li>
   <li><a href="Orange-Tree">Orange</a></li>
   <li><a href="Peanut">Peanut</a></li>
+  <li><a href="Soybeans">Soybeans</a></li>
  </ul> 
 </details>
 
