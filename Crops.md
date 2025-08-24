@@ -3,7 +3,7 @@ Extra Delight currently adds:
   * [Chili](Chili)
   * [Corn](Corn)
   * Cucumber
-  * Garlic
+  * [Garlic](Garlic)
   * [Ginger](Ginger)
   * [Mallow](Mallow)
   * [Peanut](Peanut)
