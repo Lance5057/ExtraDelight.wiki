@@ -20,6 +20,7 @@
   <li><a href="Hazelnut-Tree">Hazelnut</a></li>
   <li><a href="Lemon-Tree">Lemon</a></li>
   <li><a href="Lime-Tree">Lime</a></li>
+  <li><a href="Mallow">Mallow</a></li>
   <li><a href="Mint">Mint</a></li>
   <li><a href="Orange-Tree">Orange</a></li>
   <li><a href="Peanut">Peanut</a></li>
