@@ -2,7 +2,7 @@
 Hot peppers for all your spicy needs!
 
 ### Located in
-Any biome tagged as "HOT".
+Found in any biome tagged as "HOT"
 
 ### Added in
 2.3
