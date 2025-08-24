@@ -5,7 +5,7 @@ Extra Delight currently adds:
   * Cucumber
   * Garlic
   * [Ginger](Ginger)
-  * Mallow
+  * [Mallow](Mallow)
   * [Peanut](Peanut)
   * Soybean
 * 2 bushes/non-farmland plants
