@@ -20,3 +20,5 @@ Found in any biome tagged as "HOT"
 * Sliced Chili
 * Spaghetti Aglio e Olio
 * White Chili
+
+And any recipe using the Vegetables tag.
