@@ -138,7 +138,6 @@
 			<li><a href="Creamed-Corn">Creamed Corn</a></li>
 		</ul>
 	</details>
-	</ul>
 </details>
 
 <details>
