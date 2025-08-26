@@ -50,6 +50,7 @@
 <details>
 	<summary><a href="Foods">Foods</a></summary>
 	<ul>
+	<li>
 		<details>
 			<summary><a href="Feasts">Feasts & Servings</a></summary>
 			<ul>
@@ -102,8 +103,8 @@
 				<li><a href="Baked-Cod">Baked Cod</a></li>
 			</ul>
 		</details>
-	</ul>
-	<ul>
+	</li>
+	<li>
 		<details>
 			<summary><a href="Pies">Pies</a></summary>
 			<ul>
@@ -122,22 +123,22 @@
 				<li><a href="Key-Lime-Pie">Key Lime Pie</a></li>
 			</ul>
 		</details>
-	</ul>
-	<ul>
+	</li>
+	<li>
 		<details>
 			<summary><a href="Cakes">Cakes</a></summary>
 			<ul>
 				<li><a href=""/></li>
 			</ul>
 		</details>
-	</ul>
+	</li>
 	<details>
-			<summary><a href="Other-Foods">Other Foods</a></summary>
+		<summary><a href="Other-Foods">Other Foods</a></summary>
 		<ul>
-
 			<li><a href="Creamed-Corn">Creamed Corn</a></li>
 		</ul>
 	</details>
+	</ul>
 </details>
 
 <details>
