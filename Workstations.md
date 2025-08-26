@@ -1,13 +1,13 @@
 Extra Delight adds 10 new custom workstations:
-* Chiller
-* Dough Shaping Station
+* [Chiller](Chiller)
+* [Dough Shaping Station](Dough-Shaping)
 * [Drying Rack](Drying-Rack)
-* Evaporator
-* Fermentation Vat (and Lid)
-* Juicer
-* Melting Pot
-* Mixing Bowl
-* Mortar
-* Oven
+* [Evaporator](Evaporator)
+* [Fermentation Vat (and Lid)](Vat)
+* [Juicer](Juicer)
+* [Melting Pot](Melting-Pot)
+* [Mixing Bowl](Mixing-Bowl)
+* [Mortar](Mortar)
+* [Oven](Oven)
 
 
