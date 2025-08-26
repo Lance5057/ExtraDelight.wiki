@@ -31,7 +31,7 @@
 </details>
 
 <details>
- <summary> <a href="Foods">Foods</a> </summary>
+ <summary><a href="Foods">Foods</a> </summary>
 <ul>
  <li><a href="">Feasts & Servings</a>
   <ul>
