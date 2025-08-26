@@ -2,9 +2,18 @@
 
 <details>
  <summary><a href="Workstations">Workstations</a></summary>
- <ul>
-  <li><a href="Drying-Rack">Drying Rack</a></li>
- </ul> 
+  <ul>
+<li><a href="Chiller>Chiller</a></li>
+<li><a href="Dough Shaping Station">Dough-Shaping</a></li>
+<li><a href="Drying Rack">Drying-Rack</a></li>
+<li><a href="Evaporator">Evaporator</a></li>
+<li><a href="Fermentation Vat (and Lid)">Vat</a></li>
+<li><a href="Juicer">Juicer</a></li>
+<li><a href="Melting Pot">Melting-Pot</a></li>
+<li><a href="Mixing Bowl">Mixing-Bowl</a></li>
+<li><a href="Mortar">Mortar</a></li>
+<li><a href="Oven">Oven</a></li>
+  </ul>
 </details>
 
 <details>
