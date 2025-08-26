@@ -102,7 +102,7 @@
 				<li><a href="Baked-Cod">Baked Cod</a></li>
 			</ul>
 		</details>
-	</li>
+	</ul>
 	<ul>
 		<details>
 			<summary><a href="Pies">Pies</a></summary>
@@ -122,7 +122,7 @@
 				<li><a href="Key-Lime-Pie">Key Lime Pie</a></li>
 			</ul>
 		</details>
-	</li>
+	</ul>
 	<ul>
 		<details>
 			<summary><a href="Cakes">Cakes</a></summary>
@@ -130,7 +130,7 @@
 				<li><a href=""/></li>
 			</ul>
 		</details>
-	</li>
+	</ul>
 	<li><a href="">Other Foods</a>
 		<ul>
 			<li><a href="Creamed-Corn">Creamed Corn</a></li>
