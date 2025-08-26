@@ -19,23 +19,30 @@
 <details>
  <summary><a href="Crops">Crops</a></summary>
  <ul>
-  <li><a href="Apple-Tree">Apple Tree</a></li>
-  <li><a href="Cinnamon-Tree">Cinnamon</a></li>
   <li><a href="Chili">Chili</a></li>
   <li><a href="Coffee">Coffee</a></li>
   <li><a href="Corn">Corn</a></li>
   <li><a href="Cucumber">Cucumber</a></li>
   <li><a href="Garlic">Garlic</a></li>
   <li><a href="Ginger">Ginger</a></li>
+  <li><a href="Mallow">Mallow</a></li>
+  <li><a href="Mint">Mint</a></li>
+  <li><a href="Peanut">Peanut</a></li>
+  <li><a href="Soybeans">Soybeans</a></li>
+<li>
+<details>
+ <summary><a href="Trees">Trees</a></summary>
+ <ul>
+  <li><a href="Apple-Tree">Apple Tree</a></li>
+  <li><a href="Cinnamon-Tree">Cinnamon</a></li>
   <li><a href="Grapefruit-Tree">Grapefruit</a></li>
   <li><a href="Hazelnut-Tree">Hazelnut</a></li>
   <li><a href="Lemon-Tree">Lemon</a></li>
   <li><a href="Lime-Tree">Lime</a></li>
-  <li><a href="Mallow">Mallow</a></li>
-  <li><a href="Mint">Mint</a></li>
   <li><a href="Orange-Tree">Orange</a></li>
-  <li><a href="Peanut">Peanut</a></li>
-  <li><a href="Soybeans">Soybeans</a></li>
+ </ul>
+</details>
+</li>
  </ul> 
 </details>
 
