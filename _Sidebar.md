@@ -4,7 +4,7 @@
 	<summary><a href="Workstations">Workstations</a></summary>
 	<ul>
 		<li><a href="Chiller>Chiller</a></li>
-<li><a href=" Dough Shaping Station">Dough-Shaping< a>< li>
+		<li><a href=" Dough Shaping Station">Dough-Shaping</a></li>
 			<li><a href="Drying Rack">Drying-Rack</a></li>
 			<li><a href="Evaporator">Evaporator</a></li>
 			<li><a href="Fermentation Vat (and Lid)">Vat</a></li>
@@ -128,7 +128,7 @@
 			<details>
 				<summary><a href="Cakes">Cakes</a></summary>
 				<ul>
-					<li><a href=""></a></li>
+					<li><a href=""/></li>
 				</ul>
 			</details>
 		</li>
