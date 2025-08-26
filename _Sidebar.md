@@ -49,9 +49,21 @@
 <details>
  <summary><a href="Foods">Foods</a> </summary>
 <ul>
- <li><a href="">Feasts & Servings</a>
+<details>
+ <summary><a href="Trees">Feasts & Servings</a></summary>
   <ul>
    <li><a href="Lasagna">Lasagna</a></li>
+  </ul>
+</details>
+ </li>
+<li><a href="">Pies</a>
+  <ul>
+
+  </ul>
+ </li>
+<li><a href="">Cakes</a>
+  <ul>
+
   </ul>
  </li>
  <li><a href="">Other Foods</a>
