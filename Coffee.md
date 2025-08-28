@@ -1,1 +1,2 @@
-<img align="right" width="640" height="auto" alt="Wild Coffee" src="https://github.com/user-attachments/assets/a0f16321-f6b7-44fe-ad7f-02dc42ed6aad" />
+<img align="right" width="50%" height="auto" alt="Wild Coffee" title="A group of Wild Coffee in a Jungle biome" src="https://github.com/user-attachments/assets/a0f16321-f6b7-44fe-ad7f-02dc42ed6aad" />
+<img align="right" width="50%" height="auto" alt="Coffee growth stages" title="The four growth stages of Coffee" src="https://github.com/user-attachments/assets/ff42e926-acf9-42a5-8370-ab7f37b3480f" />
