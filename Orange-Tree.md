@@ -1,1 +1,2 @@
-<img align="right" width="640" height="auto" alt="Wild Orange Tree" src="https://github.com/user-attachments/assets/cd66efa6-6b51-42f1-8e33-6d4b83726ed4" />
+<img align="right" width="50%" height="auto" alt="Wild Orange Tree" title="A Wild Orange in a Sparse Jungle biome" src="https://github.com/user-attachments/assets/cd66efa6-6b51-42f1-8e33-6d4b83726ed4" />
+<img align="right" width="50%" height="auto" alt="Orange Leaf stages" title="The four stages of Orange Leaves" src="https://github.com/user-attachments/assets/9a2527cc-1906-4505-ab9c-0e838f94f68e" />
