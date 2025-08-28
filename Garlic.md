@@ -1,1 +1,2 @@
-<img align="right" width="640" height="auto" alt="Wild Garlic" src="https://github.com/user-attachments/assets/670fca62-aeec-4667-b886-394b000a0535" />
+<img align="right" width="50%" height="auto" alt="Wild Garlic" title="A group of Wild Garlic in a Cherry Grove biome" src="https://github.com/user-attachments/assets/670fca62-aeec-4667-b886-394b000a0535" />
+<img align="right" width="50%" height="auto" alt="Garlic growth stages" title="The four growth stages of Garlic" src="https://github.com/user-attachments/assets/e4b617bd-d8b6-470b-9c59-c790ef1b6844" />
