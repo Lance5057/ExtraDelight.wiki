@@ -1,2 +1,2 @@
-<img align="right" width="50%" height="auto" alt="Wild Ginger" title="A pair of Wild Ginger in a Sparse Jungle biome" src="https://github.com/user-attachments/assets/87d3ebfb-b2cf-4369-9e9a-0d13bdf44cdb" />
+<img align="right" width="50%" height="auto" alt="Wild Ginger" title="A group of Wild Ginger in a Sparse Jungle biome" src="https://github.com/user-attachments/assets/87d3ebfb-b2cf-4369-9e9a-0d13bdf44cdb" />
 <img align="right" width="50%" height="auto" alt="Ginger growth stages" title="The four growth stages of Ginger" src="https://github.com/user-attachments/assets/7cd5b43b-4e2f-4d33-8f55-3317bc2bfb44" />
