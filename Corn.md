@@ -8,12 +8,11 @@ Then the _Corn on the Cob_ can be used on the Farmer's Delight Cutting Board to 
 ### Location
 
 Found in any biome tagged as "PLAINS"
-
+<img align="right" width="50%" height="auto" alt="Corn growth stages" src="https://github.com/user-attachments/assets/11534f2c-284e-4c18-9607-3bf862e6f086" title="The eight growth stages of Corn" />
 ### Added in
 1.1
 
 ### Used In
-<img align="right" width="50%" height="auto" alt="Corn growth stages" src="https://github.com/user-attachments/assets/11534f2c-284e-4c18-9607-3bf862e6f086" title="The eight growth stages of corn" />
 
 * Corn Husk
   * Corn Husk Bundle
