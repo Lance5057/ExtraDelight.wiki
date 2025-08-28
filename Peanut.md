@@ -1,1 +1,2 @@
-<img align="right" width="640" height="auto" alt="Wild Peanuts" src="https://github.com/user-attachments/assets/8b1de595-9b6c-4982-ba2a-8215f43a9e72" />
+<img align="right" width="50%" height="auto" alt="Wild Peanuts" title="A few Wild Peanuts in a Sparse Jungle biome" src="https://github.com/user-attachments/assets/8b1de595-9b6c-4982-ba2a-8215f43a9e72" />
+<img align="right" width="50%" height="auto" alt="Peanut growth stages" title="The six growth stages of Peanuts" src="https://github.com/user-attachments/assets/70164ab7-faa0-43aa-a398-450d4c14d96e" />
