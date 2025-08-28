@@ -1,1 +1,2 @@
-<img align="right" width="640" height="auto" alt="Wild Hazelnut" src="https://github.com/user-attachments/assets/fc60115e-c912-40af-98af-810db550ee3a" />
+<img align="right" width="50%" height="auto" alt="Wild Hazelnut" title="A Wild Hazelnut tree in a Forest biome" src="https://github.com/user-attachments/assets/fc60115e-c912-40af-98af-810db550ee3a" />
+<img align="right" width="50%" height=auto" alt="2Hazelnut leaf stages" title="The four stages of Hazelnut Leaves" src="https://github.com/user-attachments/assets/7dd08504-cdb6-4472-992a-85d8fe8be88a" />
