@@ -14,6 +14,7 @@ Found in any biome tagged as "PLAINS"
 
 ### Used In
 <img align="right" width="50%" height="auto" alt="Corn growth stages" src="https://github.com/user-attachments/assets/11534f2c-284e-4c18-9607-3bf862e6f086" title="The eight growth stages of corn" />
+
 * Corn Husk
   * Corn Husk Bundle
   * Dried Corn Husk
