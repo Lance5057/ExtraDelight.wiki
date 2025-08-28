@@ -1,1 +1,2 @@
-<img align="right" width="640" height="auto" alt="Wild Soybeans" src="https://github.com/user-attachments/assets/507868fa-1e79-47ee-9190-d7e1b13795c5" />
+<img align="right" width="50%" height="auto" alt="Wild Soybeans" title="A pair of Wild Soybeans in a Plains biome" src="https://github.com/user-attachments/assets/507868fa-1e79-47ee-9190-d7e1b13795c5" />
+<img align="right" width="50%" height="auto" alt="Soybeans growth stages" title="The eight growth stages of Soybeans" src="https://github.com/user-attachments/assets/abceb912-4d70-423a-a5d6-774af39f1961" />
