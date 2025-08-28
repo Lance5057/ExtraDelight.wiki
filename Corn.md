@@ -1,4 +1,4 @@
-<img align="right" width="50%" height="379" src="https://github.com/user-attachments/assets/fe61f9a4-93cf-4f9b-a01f-e4725f483b55" title="A cluster of Wild Corn in a Plains biome" alt="Wild Corn"/>
+<img align="right" width="50%" height="auto" src="https://github.com/user-attachments/assets/fe61f9a4-93cf-4f9b-a01f-e4725f483b55" title="A cluster of Wild Corn in a Plains biome" alt="Wild Corn"/>
 
 A two-block high crop used in a wide array of foods and even blocks.
 
