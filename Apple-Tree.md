@@ -1,5 +1,5 @@
 <img align="right" width="50%" height="auto" alt="Wild Apple" title="A Wild Apple tree in a Forest biome" src="https://github.com/user-attachments/assets/55db7aeb-fc27-4e77-84cc-3e7ab8239510" />
-<img align="right" width="50%" height="auto" alt="Apple leaf stages" title="The four stages of Apple leaves" src="https://github.com/user-attachments/assets/c84cdd99-09de-4dac-9e9a-55b1c5e06588" />
+<img align="right" width="50%" height="auto" alt="Apple leaf stages" title="The four stages of Apple Leaves" src="https://github.com/user-attachments/assets/c84cdd99-09de-4dac-9e9a-55b1c5e06588" />
 
 A tree specifically for acquiring Apples without having to devastate the local forests.
 
