@@ -1,1 +1,2 @@
-<img align="right" width="640" height="auto" alt="Wild Cucumbers" src="https://github.com/user-attachments/assets/002e87ee-45cf-4c89-b09e-d368fe4154e4" />
+<img align="right" width="50%" height="auto" alt="Wild Cucumbers" title="A cluster of Wild Cucumber in a Windswept Hills biome" src="https://github.com/user-attachments/assets/002e87ee-45cf-4c89-b09e-d368fe4154e4" />
+<img width="50%" height="auto" alt="Cucumber growth stages" title="The eight growth stages of Cucumbers" src="https://github.com/user-attachments/assets/2624689a-4a79-4676-8222-6a32e1196b19" />
