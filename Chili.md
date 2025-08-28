@@ -1,4 +1,6 @@
-<img align="right" width="640" height="auto" alt="Wild Chili" src="https://github.com/user-attachments/assets/2e7acac6-17d0-4d7b-9363-c18da1e348ea" />
+<img align="right" width="50%" height="auto" alt="Wild Chili" title="A couple of Wild Chilis in a Jungle biome" src="https://github.com/user-attachments/assets/2e7acac6-17d0-4d7b-9363-c18da1e348ea" />
+<img align="right" width="50%" height="auto" alt="Chili growth stages" title="The seven growth stages of Chili" src="https://github.com/user-attachments/assets/a2e9f9c3-2216-47f4-9d7f-f6f581005a4a" />
+
 Hot peppers for all your spicy needs!
 
 ### Located in
