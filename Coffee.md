@@ -5,7 +5,7 @@ Coffee time!
 Right-click on the Coffee Bush when it sprouts red and yellow fruit to gain _Coffee Cherries_, then dry them on the [Drying Rack](Drying-Rack) to get _Green Coffee_, then roast those in any hot place (Furnace, Oven, Campfire etc) to gain _Coffee Beans_.  
 _Coffee Beans_ can then be ground in the [Mortar](Mortar) to make _Ground Coffee_... or dipped in Chocolate Fondue...
 
-### Located in
+### Location
 Found in any biome tagged as "JUNGLE"
 
 ### Added in
