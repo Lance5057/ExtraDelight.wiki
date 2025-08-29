@@ -4,7 +4,7 @@
 A two-block high crop used in a wide array of foods and even blocks.
 
 Right-clicking on a mature Corn plant will harvest _Unshucked Corn_ (and a few Corn seeds to keep Right-Click Harvest mods and Villagers happy) which can then be "shucked" by holding down right-click to gain a _Corn on the Cob_ and a couple each of _Corn Husk_ and _Corn Silk_.  
-Then the _Corn on the Cob_ can be used on the Farmer's Delight Cutting Board to acquire some _Corn_ and a _Corn Cob_.
+Then the _Corn on the Cob_ can be cut on the Farmer's Delight Cutting Board to acquire some _Corn_ and a _Corn Cob_.
 
 ### Location
 
