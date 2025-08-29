@@ -5,7 +5,7 @@ Vampires begone!
 
 Right-click on the Garlic crop when the purple flowers sprout to gain _Garlic_ (and a couple of Cloves of Garlic to keep Right-Click Harvest mods and Villagers happy). _Garlic_ itself cannot be eaten, instead you must cut it up into _Cloves of Garlic_.
 
-### Located in
+### Location
 Found in any biome tagged as both "SLOPE" and "TEMPERATE"
 
 ### Added in
