@@ -2,8 +2,8 @@
 <img align="right" width="50%" height="auto" alt="Coffee growth stages" title="The four growth stages of Coffee" src="https://github.com/user-attachments/assets/ff42e926-acf9-42a5-8370-ab7f37b3480f" />
 
 Coffee time!  
-Dry the Coffee Cherries on the [Drying Rack](Drying-Rack) to get Green Coffee, then roast them to gain Coffee Beans.  
-Coffee Beans can then be ground in the [Mortar](Mortar) to make Ground Coffee... or dipped in Chocolate Fondue...
+Right-click on the Coffee Bush when it sprouts red and yellow fruit to gain _Coffee Cherries_, then dry them on the [Drying Rack](Drying-Rack) to get _Green Coffee_, then roast those in any hot place (Furnace, Oven, Campfire etc) to gain _Coffee Beans_.  
+_Coffee Beans_ can then be ground in the [Mortar](Mortar) to make _Ground Coffee_... or dipped in Chocolate Fondue...
 
 ### Located in
 Found in any biome tagged as "JUNGLE"
