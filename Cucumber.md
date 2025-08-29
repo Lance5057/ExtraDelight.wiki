@@ -5,7 +5,7 @@ Cuke 'em!
 
 Right-click on the Cucumber plant when the yellow flowers start to droop to gain some Cucumbers (and a few Cucumber Seeds to keep Right-Click Harvest mods and Villagers happy) to start your pickling journey!
 
-### Located in
+### Location
 Found in any biome tagged as "HILL"
 
 ### Added in
