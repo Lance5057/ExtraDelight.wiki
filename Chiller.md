@@ -1,6 +1,9 @@
 <img align="right" width="200px" height="auto" alt="Chiller" title="The Chiller" src="https://github.com/user-attachments/assets/65c1b0f3-a00d-428b-91bc-8f2f8cbbd11f" />
 The Chiller chills a range of icy treats - solidifying chocolate, jelly, ice cream etc!
 
+### Added in
+2.1
+
 ### Used to make
 * Apple Popsicle
 * Caramel Pop
