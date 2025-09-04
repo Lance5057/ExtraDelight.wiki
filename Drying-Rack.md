@@ -3,6 +3,9 @@ The Drying Rack can have a range of ingredients placed on it to create dried ver
 
 Shift + Right Click in order to remove items either before or after drying them.
 
+### Added in
+1.0
+
 ### Used to make:
 * Agar Agar Sheets
 * Cinnamon Stick
