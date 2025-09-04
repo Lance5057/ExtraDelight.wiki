@@ -16,8 +16,20 @@ Found in any biome tagged as "HILLS"
     * Preserved Lemon Pasta
 * Lemon Cucumber Cake
 * Lemon Juice
+  * Jar of Preserved Lemons
+  * Lemon Cucumber Cake
+  * Lemon Curd
+  * Lemon Delicious
+  * Lemon Posset
+  * Lemonade
 * Lemon Marmalade
 * Lemon Zest
+  * Candied Citrus Zest
+  * Eton Mess
+  * Lemon Cucumber Cake
+  * Lemon Curd
+  * Lemon Delicious
+  * Lemon Posset
 * Lemonade
   * Tray of Lemonade
 * Sliced Lemon
