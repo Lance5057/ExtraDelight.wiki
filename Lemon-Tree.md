@@ -17,6 +17,7 @@ Found in any biome tagged as "HILLS"
 * Lemon Cucumber Cake
 * Lemon Juice
 * Lemon Marmalade
+* Lemon Zest
 * Lemonade
   * Tray of Lemonade
 * Sliced Lemon
