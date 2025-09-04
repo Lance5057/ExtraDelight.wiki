@@ -11,5 +11,21 @@ Found in any biome tagged as "HOT"
 
 ### Used in
 * Lime Crate
+* Citrus, Onion, and Mint Salad
+* Key Lime Pie
+* Lime Juice
+  * Key Lime Pie
+  * Lime Soufflé
+  * Limeade
+  * Melon and Lime Glazed Chicken
+  * Thai Melon Salad
+* Lime Marmalade
 * Lime Zest
+  * Candied Citrus Zest
+  * Key Lime Pie
+  * Lime Soufflé
+* Limeade
+  * Tray of Limeade
 * Sliced Lime
+
+And any recipe using the Fruit, processed Fruit, or Processed Citrus tags.
