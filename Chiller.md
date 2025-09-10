@@ -1,6 +1,9 @@
 <img align="right" width="200px" height="auto" alt="Chiller" title="The Chiller" src="https://github.com/user-attachments/assets/65c1b0f3-a00d-428b-91bc-8f2f8cbbd11f" />
 The Chiller chills a range of icy treats - solidifying chocolate, jelly, ice cream etc!
 
+It takes in a fluid, up to 4 ingredients, a container, and something to chill everything down (like ice).  
+If you have all the correct ingredients but nothing is happening... you might need to empty the drip-tray!
+
 ### Added in
 2.1
 
