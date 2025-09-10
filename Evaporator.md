@@ -1,8 +1,8 @@
-<img width="auto" height="200" alt="Evaporator" title="The Evaporator" src="https://github.com/user-attachments/assets/f58fa794-78a5-473e-b710-5936982dcad8" />
+<img width="200" height="200" alt="Evaporator" title="The Evaporator" src="https://github.com/user-attachments/assets/f624fa1a-604e-4944-98ad-d3d684129bc0" />
 ->
-<img width="auto" height="200" alt="Filled Evaporator" title="The Evaporator filled with Water" src="https://github.com/user-attachments/assets/29b1b5d4-093f-4e99-b0c1-953bf1cacec0" />
+<img width="200" height="200" alt="Filled Evaporator" title="The Evaporator filled with Water" src="https://github.com/user-attachments/assets/246dd180-f6ac-45f5-8011-cd3da1118c3f" />
 ->
-<img width="auto" height="200" alt="Finished Evaporator" title="The Evaporator now filled with Salt" src="https://github.com/user-attachments/assets/bd18b9bc-934f-40b1-b837-24f74852461e" />
+<img width="200" height="200" alt="Finished Evaporator" title="The Evaporator now filled with Salt" src="https://github.com/user-attachments/assets/6fee52ed-c82d-49c3-adaa-75917f7fe678" />
 
 The Evaporator is for drying liquids into... stuff.
 
