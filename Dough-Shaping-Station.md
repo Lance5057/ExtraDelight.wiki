@@ -2,6 +2,8 @@
 
 The Dough Shaping Station is for squashing doughs into... shapes!
 
+It works like the Stonecutter - drop your dough into the input slot and select from the options.
+
 ### Added in
 1.0
 
