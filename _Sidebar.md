@@ -7,7 +7,7 @@
 		<li><a href="Dough-Shaping-Station">Dough Shaping</a></li>
 		<li><a href="Drying-Rack">Drying Rack</a></li>
 		<li><a href="Evaporator">Evaporator</a></li>
-		<li><a href="Fermentation Vat (and Lid)">Vat</a></li>
+		<li><a href="Fermentation Vat (and Lid)">Fermentation Vat (and Lid)</a></li>
 		<li><a href="Juicer">Juicer</a></li>
 		<li><a href="Melting Pot">Melting-Pot</a></li>
 		<li><a href="Mixing Bowl">Mixing-Bowl</a></li>
