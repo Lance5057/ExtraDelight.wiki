@@ -14,3 +14,14 @@ Then right-click on it with a shovel to get your finished product.
 
 ### Used to make
 * Salt
+And depending on the biome you have a chance for:
+** Bone Meal
+** Clay Ball
+** Cod
+** Gravel
+** Leather Boots
+** Lily Pad
+** Rotten Flesh
+** Salmon
+** Sand
+** Stick
