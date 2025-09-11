@@ -96,3 +96,5 @@ Current stirring options are the Spoon and the Whisk.
 * Tomato Pasta
 * Wheat Dough (from Farmer's Delight)
 * Whipped Cream
+
+Also if you right click on it with an Egg you will separate it into an Egg Yolk (left in your hand) and some Egg White (in the Mixing Bowl fluid Tank).
