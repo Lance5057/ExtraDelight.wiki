@@ -2,7 +2,7 @@
 
 Used to crush ingredients to get at the goodness inside - your first step towards bread made without straw!
 
-Will require its trusty partner - the Pestle.
+Will require its trusty partner - the [Pestle](Pestle).
 
 ### Added in
 1.0
