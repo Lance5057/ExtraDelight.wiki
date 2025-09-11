@@ -1,7 +1,7 @@
 # [ExtraDelight](https://github.com/Lance5057/ExtraDelight/wiki)
 
 <details>
-	<summary><a href="Workstations">Workstations</a></summary>
+	<summary><a href="Tools">Tools</a></summary>
 	<ul>
 		<li><a href="Chiller">Chiller</a></li>
 		<li><a href="Dough-Shaping-Station">Dough Shaping</a></li>
