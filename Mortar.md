@@ -17,7 +17,7 @@ Will require its trusty partner - the [Pestle](Pestle).
 * Cocoa Solids
 * Cooking Oil
 * Cornmeal
-* Dyes - the Mortar can make all dyes the same as the Farmer's Delight Cutting Board - so at a slightly higher rate than in the vanilla Crafting Table
+* Dyes - the Mortar can make all dyes the same as the Farmer's Delight Cutting Board, i.e. at a slightly higher rate than in the vanilla Crafting Table
 * Flour
 * Ground Cinnamon
 * Ground Coffee
