@@ -4,6 +4,9 @@
 
 # Box Grater
 
+### Added in
+1.0
+
 Used on the Farmer's Delight Cutting Board to make:
 * Breadcrumbs
 * Grated Carrot
@@ -16,9 +19,15 @@ Used on the Farmer's Delight Cutting Board to make:
 
 # Pestle
 
+### Added in
+1.0
+
 Used in the [Mortar](Mortar) for all of its recipes.
 
 # Spoon
+
+### Added in
+1.0
 
 Used in the [Mixing Bowl](Mixing-Bowl) for almost all of its recipes, except for the ones listed below under the [Whisk](Utensils#Whisk)
 
@@ -27,6 +36,9 @@ Also used on the Farmer's Delight Cutting Board to peel [Ginger](Ginger).
 And finally it is also the tool of choice for acquiring a selection of Feast servings, particularly out of jars.
 
 # Whisk
+
+### Added in
+2.6
 
 Used in the [Mixing Bowl](Mixing-Bowl) to make:
 * Aioli
