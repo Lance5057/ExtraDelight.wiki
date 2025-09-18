@@ -6,7 +6,7 @@
 
 ### Used to make
 
-* All [bulk baking](Oven#bulk-bake) recipes
+* All [bulk baking](Oven#bulk-bake) recipes except Bread
 * Baked Cod
 * BBQ Ribs
 * Beef Wellington
@@ -49,7 +49,30 @@ Currently nothing :(
 ### Added in
 2.1
 
+### Used to make
+
+* Blood Chocolate Bar
+* Blood Chocolate Filled Bar
+* Dark Chocolate Bar
+* Dark Chocolate Filled Bar
+* Milk Chocolate Bar
+* Milk Chocolate Filled Bar
+* White Chocolate Bar
+* White Chocolate Filled Bar
+
+# Loaf Pan
+
 <img align="right" width="200" height="auto" alt="Loaf Pan" title="The Loaf Pan" src="https://github.com/user-attachments/assets/9c147eb8-a0e2-4e94-a5a3-13bd371774fe" />
+
+### Added in
+1.0
+
+### Used to make
+
+* Bread (from vanilla Minecraft, Farmer's Delight recipe from Wheat Dough) in [bulk](Oven#bulk-bake)
+* Fruit Bread
+* Meat Loaf
+
 <img align="right" width="200" height="auto" alt="Muffin Tin" title="The Muffin Tin" src="https://github.com/user-attachments/assets/f7a3707f-9502-479c-915e-82a2e6d95901" />
 <img align="right" width="200" height="auto" alt="Pie Dish" title="The Pie Dish" src="https://github.com/user-attachments/assets/1d7d0b95-db86-46bf-b511-481641981ad9" />
 <img align="right" width="200" height="auto" alt="Serving Pot" title="The Serving Pot" src="https://github.com/user-attachments/assets/39f860d6-fb49-48b2-a84e-b72e2a30394d" />
