@@ -21,13 +21,13 @@
     <ul>
 	<li><a href="Bakeware">Bakeware/Trays</a></li>
 	<li><a href="Utensils#Box-Grater">Box Grater</a></li>
-	<li><a href="Funnel">Funnel</a></li>
-	<li><a href="Jar">Jar</a></li>
-	<li><a href="Keg">Keg</a></li>
+	<li><a href="Fluid-Tools#Funnel">Funnel</a></li>
+	<li><a href="Fluid-Tools#Jar">Jar</a></li>
+	<li><a href="Fluid-Tools#Keg">Keg</a></li>
 	<li><a href="Offset-Spatula">Offset Spatula</a></li>
 	<li><a href="Utensils#Pestle">Pestle</a></li>
 	<li><a href="Utensils#Spoon">Spoon</a></li>
-	<li><a href="Tap">Tap</a></li>
+	<li><a href="Fluid-Tools#Tap">Tap</a></li>
 	<li><a href="Utensils#Whisk">Whisk</a></li>
     </ul>
 </details>
