@@ -1,7 +1,7 @@
 <img align="right" width="200" height="auto" alt="Mixing Bowl" title="The Mixing Bowl" src="https://github.com/user-attachments/assets/5fc7a769-aae3-4f74-a82e-18ae097fd6fd" />
 The Mixing Bowl can make all sorts of tasty things! It can take multiple fluids and up to 9 ingredients, and requires a certain utensil to stir it with.
 
-Current stirring options are the Spoon and the Whisk.
+Current stirring options are the [Spoon](Utensils#Spoon) and the [Whisk](Utensils#Whisk).
 
 ### Added in
 1.0
