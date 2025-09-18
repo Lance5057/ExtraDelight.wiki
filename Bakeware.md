@@ -152,6 +152,71 @@ Currently nothing :(
 ### Added in
 1.0
 
+### Used to make
+
+* Apple Chips
+* Apple Cinnamon Cookie
+* Apple Cinnamon Cookie Block
+* Baked Potato (from vanilla Minecraft) in [bulk](Oven#bulk-bake)
+* Cheeseburger Pickle Popper
+* Cheesy Garlic Bread
+* Chocolate Chip Cookie Block
+* Chocolate Cookie
+* Chocolate Cookie Block
+* Cooked Cactus Paddle in [bulk](Oven#bulk-bake)
+* Cooked Chicken (from vanilla Minecraft) in [bulk](Oven#bulk-bake)
+* Cooked Cod (from vanilla Minecraft) in [bulk](Oven#bulk-bake)
+* Cooked Mutton (from vanilla Minecraft) in [bulk](Oven#bulk-bake)
+* Cooked Porkchop (from vanilla Minecraft) in [bulk](Oven#bulk-bake)
+* Cooked Rabbit (from vanilla Minecraft) in [bulk](Oven#bulk-bake)
+* Cooked Salmon (from vanilla Minecraft) in [bulk](Oven#bulk-bake)
+* Cookie (from vanilla Minecraft)
+* Crackers
+* Egg in a Basket
+* Garlic Bread
+* Gingerbread Alex in [bulk](Oven#bulk-bake)
+* Gingerbread Cookie
+* Gingerbread Cookie Block
+* Gingerbread Creeper in [bulk](Oven#bulk-bake)
+* Gingerbread Diamond in [bulk](Oven#bulk-bake)
+* Gingerbread Emerald in [bulk](Oven#bulk-bake)
+* Gingerbread Pickaxe in [bulk](Oven#bulk-bake)
+* Gingerbread Steve in [bulk](Oven#bulk-bake)
+* Gingerbread Sword in [bulk](Oven#bulk-bake)
+* Gingerbread Villager in [bulk](Oven#bulk-bake)
+* Glow Berry Cookie
+* Glow Berry Cookie Block
+* Grilled Cheese in [bulk](Oven#bulk-bake)
+* Grilled Corn on the Cob in [bulk](Oven#bulk-bake)
+* Honey Cookie
+* Honey Cookie Block
+* Kyiv Cake
+* Meringue
+* Nut Butter Cookie
+* Nut Butter Cookie Block
+* Pavlova
+* Pumpkin Cookie
+* Pumpkin Cookie Block
+* Roasted Apple in [bulk](Oven#bulk-bake)
+* Roasted Carrot in [bulk](Oven#bulk-bake)
+* Roasted Garlic in [bulk](Oven#bulk-bake)
+* Sausage Roll
+* Steak (from vanilla Minecraft) in [bulk](Oven#bulk-bake)
+* Stuffed Mushrooms
+* Sugar Cookie
+* Sugar Cookie Alex in [bulk](Oven#bulk-bake)
+* Sugar Cookie Block
+* Sugar Cookie Creeper in [bulk](Oven#bulk-bake)
+* Sugar Cookie Diamond in [bulk](Oven#bulk-bake)
+* Sugar Cookie Emerald in [bulk](Oven#bulk-bake)
+* Sugar Cookie Pickaxe in [bulk](Oven#bulk-bake)
+* Sugar Cookie Steve in [bulk](Oven#bulk-bake)
+* Sugar Cookie Sword in [bulk](Oven#bulk-bake)
+* Sugar Cookie Villager in [bulk](Oven#bulk-bake)
+* Sweet Berry Cookie
+* Sweet Berry Cookie Block
+* Toast in [bulk](Oven#bulk-bake)
+
 # Square Pan
 
 <img align="right" width="200" height="auto" alt="Square Pan" title="The Square Pan" src="https://github.com/user-attachments/assets/fbbdd3e8-8a9b-4dbf-90b8-41807b576279" />
