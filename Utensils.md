@@ -7,7 +7,8 @@
 ### Added in
 1.0
 
-Used on the Farmer's Delight Cutting Board to make:
+### Used
+On the Farmer's Delight Cutting Board to make:
 * Breadcrumbs
 * Grated Carrot
 * Grated Garlic
@@ -22,14 +23,16 @@ Used on the Farmer's Delight Cutting Board to make:
 ### Added in
 1.0
 
-Used in the [Mortar](Mortar) for all of its recipes.
+### Used
+In the [Mortar](Mortar) for all of its recipes.
 
 # Spoon
 
 ### Added in
 1.0
 
-Used in the [Mixing Bowl](Mixing-Bowl) for almost all of its recipes, except for the ones listed below under the [Whisk](Utensils#Whisk)
+### Used
+In the [Mixing Bowl](Mixing-Bowl) for almost all of its recipes, except for the ones listed below under the [Whisk](Utensils#Whisk)
 
 Also used on the Farmer's Delight Cutting Board to peel [Ginger](Ginger).
 
@@ -40,7 +43,8 @@ And finally it is also the tool of choice for acquiring a selection of Feast ser
 ### Added in
 2.6
 
-Used in the [Mixing Bowl](Mixing-Bowl) to make:
+### Used 
+In the [Mixing Bowl](Mixing-Bowl) to make:
 * Aioli
 * Butter
 * Dalgona Coffee
