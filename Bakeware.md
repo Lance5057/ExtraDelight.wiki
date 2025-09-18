@@ -98,6 +98,31 @@ Currently nothing :(
 ### Added in
 1.0
 
+### Used to make
+
+* Apple Cheesecake
+* Apple Pie (from Farmer's Delight)
+* Bacon and Egg Pie
+* Caramel Cheesecake
+* Cheesecake
+* Chocolate Cheesecake
+* Chocolate Pie (from Farmer's Delight)
+* Glow Berry Cheesecake
+* Glow Berry Pie
+* Honey Cheesecake
+* Key Lime Pie
+* Lemon Meringue Pie
+* Meat Pie
+* Milk Tart
+* Panforte
+* Pie Crust (from Farmer's Delight)
+* Pumpkin Cheesecake
+* Pumpkin Pie
+* Quiche
+* Steak and Pickled Onion Pie
+* Sweet Berry Cheesecake
+* Sweet Berry Pie
+
 # Serving Pot
 
 <img align="right" width="200" height="auto" alt="Serving Pot" title="The Serving Pot" src="https://github.com/user-attachments/assets/39f860d6-fb49-48b2-a84e-b72e2a30394d" />
