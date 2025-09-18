@@ -237,5 +237,28 @@ Currently nothing :(
 ### Added in
 1.0
 
+### Used to make
 
-
+* Apple Crisp
+* Blondies
+* Brownies
+* Cake (from vanilla Minecraft)
+* Cheesymite Scrolls
+* Chocolate Cake
+* Christmas Pudding
+* Cinnamon Rolls
+* Coffee Cake
+* Corn Pudding
+* Fat Potatoes
+* Hotdish Dinner
+* Lemon Cucumber Cake
+* Marshmallow Slice
+* Melon Layer Cake
+* Monkey Bread
+* Pan of Lasagna
+* Pork and Apples
+* Pot Roast
+* Potatoes au Gratin
+* Shepherd's Pie (from Farmer's Delight)
+* Sticky Toffee Pudding
+* Stuffed Apples
