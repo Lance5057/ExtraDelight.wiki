@@ -73,11 +73,51 @@ Currently nothing :(
 * Fruit Bread
 * Meat Loaf
 
+# Muffin Tin
+
 <img align="right" width="200" height="auto" alt="Muffin Tin" title="The Muffin Tin" src="https://github.com/user-attachments/assets/f7a3707f-9502-479c-915e-82a2e6d95901" />
+
+### Added in
+1.0
+
+### Used to make
+
+* Blood Chocolate Truffle
+* Chocolate Orange
+* Dark Chocolate Truffle
+* Mallow Cup
+* Marshmallow
+* Milk Chocolate Truffle
+* Nut Butter Cup
+* White Chocolate Truffle
+
+# Pie Dish
+
 <img align="right" width="200" height="auto" alt="Pie Dish" title="The Pie Dish" src="https://github.com/user-attachments/assets/1d7d0b95-db86-46bf-b511-481641981ad9" />
+
+### Added in
+1.0
+
+# Serving Pot
+
 <img align="right" width="200" height="auto" alt="Serving Pot" title="The Serving Pot" src="https://github.com/user-attachments/assets/39f860d6-fb49-48b2-a84e-b72e2a30394d" />
+
+### Added in
+2.0
+
+# Sheet Tray
+
 <img align="right" width="200" height="auto" alt="Sheet Tray" title="The Sheet Tray" src="https://github.com/user-attachments/assets/d80d1fae-caf7-4a83-b56e-2556830c98d0" />
+
+### Added in
+1.0
+
+# Square Pan
+
 <img align="right" width="200" height="auto" alt="Square Pan" title="The Square Pan" src="https://github.com/user-attachments/assets/fbbdd3e8-8a9b-4dbf-90b8-41807b576279" />
+
+### Added in
+1.0
 
 
 
