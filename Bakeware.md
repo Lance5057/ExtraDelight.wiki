@@ -130,6 +130,21 @@ Currently nothing :(
 ### Added in
 2.0
 
+### Used to make
+
+* Chili con Carne
+* Pot of Beef Stew
+* Pot of Chicken Stew
+* Pot of Curry
+* Pot of Fish Stew
+* Pot of Mac and Cheese
+* Pot of Mutton Stew
+* Pot of Pork Stew
+* Pot of Rabbit Stew
+* Stuffing
+* White Chili
+
+
 # Sheet Tray
 
 <img align="right" width="200" height="auto" alt="Sheet Tray" title="The Sheet Tray" src="https://github.com/user-attachments/assets/d80d1fae-caf7-4a83-b56e-2556830c98d0" />
