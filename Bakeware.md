@@ -6,7 +6,7 @@
 
 ### Used to make
 
-* All bulk baking recipes
+* All [bulk baking](Oven#bulk-bake) recipes
 * Baked Cod
 * BBQ Ribs
 * Beef Wellington
