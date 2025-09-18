@@ -6,14 +6,21 @@
 
 ### Used to make
 
-* All [bulk baking](Oven#bulk-bake) recipes except Bread
 * Baked Cod
 * BBQ Ribs
+* Beef Patty (from Farmer's Delight) in [bulk](Oven#bulk-bake)
 * Beef Wellington
 * Chicken Kiev
 * Chicken Parmesan
+* Coffee Beans in [bulk](Oven#bulk-bake)
+* Cooked Bacon (from Farmer's Delight) in [bulk](Oven#bulk-bake)
+* Cooked Chicken Cuts (from Farmer's Delight) in [bulk](Oven#bulk-bake)
+* Cooked Cod Slice (from Farmer's Delight) in [bulk](Oven#bulk-bake)
+* Cooked Mutton Chops (from Farmer's Delight) in [bulk](Oven#bulk-bake)
+* Cooked Salmon Slice (from Farmer's Delight) in [bulk](Oven#bulk-bake)
 * Crown Roast of Lamb
 * French Toast
+* Fried Egg (from Farmer's Delight) in [bulk](Oven#bulk-bake)
 * Fudge
 * Graham Cracker
 * Grilled Grapefruit
@@ -22,12 +29,18 @@
 * Jalapeño Popper
 * Mint Encrusted Lamb
 * Peppermint Bark
+* Puffed Rice in [bulk](Oven#bulk-bake)
 * Puffed Rice Treats
 * Pumpkin Roll
 * Roast Chicken (from Farmer's Delight)
+* Roasted Cocoa Beans in [bulk](Oven#bulk-bake)
+* Roasted Hazelnuts in [bulk](Oven#bulk-bake)
+* Roasted Peanuts in [bulk](Oven#bulk-bake)
+* Roasted Pumpkin Seeds in [bulk](Oven#bulk-bake)
 * Rocky Road
 * Rombosse
 * Scotcharoos
+* Smoked Ham (from Farmer's Delight) in [bulk](Oven#bulk-bake)
 * Stuffed Heart
 * Toffee
 
