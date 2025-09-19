@@ -9,9 +9,15 @@ Works on frosted gingerbread and chocolate blocks to change the patterns, as wel
 1.2
 
 ## Chocolate Blocks
-<img width="620" height="429" alt="Chocolate Blocks" title="The different styles available for Blood, Dark, Milk and White Chocolate blocks" src="https://github.com/user-attachments/assets/0e04646f-d894-4656-8645-d6cd9ecc7f6a" />
+<img width="620" height="429" alt="Chocolate Blocks" title="The 6 different styles available for Blood, Dark, Milk and White Chocolate blocks" src="https://github.com/user-attachments/assets/0e04646f-d894-4656-8645-d6cd9ecc7f6a" />
 
 The basic Chocolate blocks in all four types have six different styles available.
+
+## Evaporator
+<img width="328" height="314" alt="Evaporators" title="The 5 different styles available for the Evaporator" src="https://github.com/user-attachments/assets/db331a94-19d8-48e7-9323-83c74a490f97" />
+
+The Evaporator can be styled in a dark iron like the Cauldron, Gold, Netherite, Copper, and Iron.
+
 
 ## Frosted Gingerbread Blocks
 <img width="694" height="481" alt="Frosted Gingerbread Blocks" title="All 176 options for Frosted Gingerbread Blocks" src="https://github.com/user-attachments/assets/03ed1090-84be-447f-a1b9-c7acbe55ef06" />
@@ -26,4 +32,4 @@ The Mixing Bowl can be styled in all 11 woods (including Bamboo), Glass, Stone, 
 ## Mortar
 <img width="353" height="335" alt="Mortars" title="All 16 styles available for the Mortar" src="https://github.com/user-attachments/assets/2ce62a59-6d7a-4229-9464-5caa86e0b232" />
 
-The Mortar can be styled in Stone, Granite, Diorite, Andesite, Deepslate, Tuff, Sandstone, Red Sandstone, Prismarine, Netherrack, Basalt, BLackstone, End Stone, Bedrock, Amethyst, or Gilded Blackstone
+The Mortar can be styled in Stone, Granite, Diorite, Andesite, Deepslate, Tuff, Sandstone, Red Sandstone, Prismarine, Netherrack, Basalt, Blackstone, End Stone, Bedrock, Amethyst, or Gilded Blackstone
