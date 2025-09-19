@@ -1,7 +1,7 @@
 # Funnel
 <img align="right" width="auto" height="200" alt="Funnel" title="Funnel pointing down and to the side" src="https://github.com/user-attachments/assets/a5b6c45a-66b1-467a-bd3a-e9f886d95e81" />
 
-A hopper for fluids! Can drain **in** to the [Mixing Bowl](Mixing-Bowl), **out** of the [Mortar](Mortar), and **in and out** of a [Keg](#keg), Jar, or Chiller. Or you can manually tip fluid in the top using a bucket or Jar. It will even pick up a fluid block (if one happens to be sitting on top of it) and spit it out the bottom if there is space.
+A hopper for fluids! Can drain **in** to the [Mixing Bowl](Mixing-Bowl), **out** of the [Mortar](Mortar), and **in and out** of a [Keg](#keg), [Jar](#jar), or [Chiller](Chiller). Or you can manually tip fluid in the top using a bucket or Jar. It will even pick up a fluid block (if one happens to be sitting on top of it) and spit it out the bottom if there is space.
 
 ### Added in
 2.1
@@ -19,7 +19,7 @@ A means of picking up less than (and up to) a bucket of a fluid. For example, it
 
 Stores up to 8 buckets of any single fluid. Best friends with the [Funnel](Fluid-Tools#Funnel).
 
-Can have fluid taken out or put in with Buckets, Glass Bottles (after 2.5), or the [Jar](Fluid-Tools#Jar)
+Can have fluid taken out or put in with Buckets, Glass Bottles (after 2.5), or the [Jar](#Jar)
 
 ### Added in
 2.0
