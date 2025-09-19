@@ -25,4 +25,5 @@ The Mixing Bowl can be styled in all 11 woods (including Bamboo), Glass, Stone, 
 
 ## Mortar
 <img width="353" height="335" alt="Mortars" title="All 16 styles available for the Mortar" src="https://github.com/user-attachments/assets/2ce62a59-6d7a-4229-9464-5caa86e0b232" />
+
 The Mortar can be styled in Stone, Granite, Diorite, Andesite, Deepslate, Tuff, Sandstone, Red Sandstone, Prismarine, Netherrack, Basalt, BLackstone, End Stone, Bedrock, Amethyst, or Gilded Blackstone
