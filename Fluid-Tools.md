@@ -3,7 +3,7 @@
 A hopper for fluids! Can drain **in** to the Mixing Bowl, **out** of the Mortar, and **in and out** of a Keg, Jar, or Chiller. Or you can manually tip fluid in the top using a bucket or Jar. It will even pick up a fluid block (if one happens to be sitting on top of it) and spit it out the bottom if there is space.
 
 ### Added in
-2.0
+2.1
 
 # Jar
 
