@@ -2,12 +2,17 @@
 
 Your kitchen’s fairy godmother! A wave of this magic wand and your kitchen is re-styled.
 
-Works on frosted gingerbread and chocolate blocks to change the patterns, as well as giving your [Mortars](Mortar), [Mixing Bowls](Mixing-Bowl), and [bakeware](Bakeware) a new look.
+Works on frosted gingerbread and chocolate blocks to change the patterns, as well as giving your [Mortars](Mortar), [Mixing Bowls](Mixing-Bowl), [Vats, Lids](Fermentation%20Vat%20(and%20Lid)), [Evaporators](Evaporator), Fruit Bowls and [bakeware](Bakeware) a new look.
 
 ### Added in
 1.2
 
 ## Chocolate Blocks
-<img align="right" width="620" height="429" alt="Chocolate Blocks" title="The different styles available for Blood, Dark, Milk and White Chocolate blocks" src="https://github.com/user-attachments/assets/0e04646f-d894-4656-8645-d6cd9ecc7f6a" />
+<img width="620" height="429" alt="Chocolate Blocks" title="The different styles available for Blood, Dark, Milk and White Chocolate blocks" src="https://github.com/user-attachments/assets/0e04646f-d894-4656-8645-d6cd9ecc7f6a" />
 
 The basic Chocolate blocks in all four types have six different styles available.
+
+## Frosted Gingerbread Blocks
+<img width="694" height="481" alt="Frosted Gingerbread Blocks" title="All 176 options for Frosted Gingerbread Blocks" src="https://github.com/user-attachments/assets/03ed1090-84be-447f-a1b9-c7acbe55ef06" />
+
+There are 11 styles of frosting available in all 16 colours.
