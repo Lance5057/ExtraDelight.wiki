@@ -15,7 +15,7 @@ A means of picking up less than (and up to) a bucket of a fluid. For example, it
 # Keg
 <img align="right" width="auto" height="200" alt="Keg part full" title="The Keg part full of Water" src="https://github.com/user-attachments/assets/b1722c27-7738-4dfe-b4ce-96d0a1e4d1e9" /><img align="right" width="auto" height="200" alt="Keg empty" title="The Keg when empty" src="https://github.com/user-attachments/assets/dc7fc68d-763d-4db4-b1a7-6aca8261822d" />
 
-Stores up to 8 buckets of any single fluid. Best friends with the Funnel.
+Stores up to 8 buckets of any single fluid. Best friends with the [Funnel](Fluid-Tools#Funnel).
 
 Can have fluid taken out or put in with Buckets, Glass Bottles (after 2.5), or the [Jar](Fluid-Tools#Jar)
 
@@ -23,8 +23,11 @@ Can have fluid taken out or put in with Buckets, Glass Bottles (after 2.5), or t
 2.0
 
 # Tap
+<img align="right" width="auto" height="200" alt="image" src="https://github.com/user-attachments/assets/a93bc5e3-b16e-4b2e-8a07-a37a4317c68d" />
 
-In its raw form. Right-click with a bucket to fill the bucket with water. Drippin’.
+The infinite water source made infinitely more compact! And you don't have to worry about accidentally scooping up the wrong bit of water.
+
+Can also be crafted into a [Sink Cabinet](Cabinets#sink-cabinets) for a more indoorsy look.
 
 ### Added in
 2.0
