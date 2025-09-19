@@ -1,5 +1,5 @@
 
-<img width="100%" height="auto" alt="Utensils" title="From left to right, the Box Grater, the Pestle, the Spoon, and the Whisk." src="https://github.com/user-attachments/assets/4dd7d422-b7df-47f8-a877-39bb0faebba3" />
+<img width="100%" height="auto" alt="Utensils" title="From left to right, the Box Grater, the Stone Pestle, the Iron Spoon, and the Whisk." src="https://github.com/user-attachments/assets/4dd7d422-b7df-47f8-a877-39bb0faebba3" />
 
 
 # Box Grater
