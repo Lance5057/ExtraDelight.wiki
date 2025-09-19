@@ -19,7 +19,7 @@ A means of picking up less than (and up to) a bucket of a fluid. For example, it
 
 Stores up to 8 buckets of any single fluid. Best friends with the [Funnel](Fluid-Tools#Funnel).
 
-Can have fluid taken out or put in with Buckets, Glass Bottles (after 2.5), or the [Jar](#Jar)
+Can have fluid taken out or put in with Buckets, Glass Bottles (after 2.5), or the [Jar](#Jar).
 
 ### Added in
 2.0
