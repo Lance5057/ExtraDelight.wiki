@@ -6,6 +6,7 @@ A hopper for fluids! Can drain **in** to the Mixing Bowl, **out** of the Mortar,
 2.1
 
 # Jar
+<img align="right" width="auto" height="200" alt="Jars" title="Jar empty and part-full of Water" src="https://github.com/user-attachments/assets/bd47398f-1479-4efd-8fae-4c19be8e57c1" />
 
 A means of picking up less than (and up to) a bucket of a fluid. For example, it can be used to scoop fluid out of the Mortar and transfer it to the Mixing Bowl, or just place it down on a shelf.
 
@@ -23,7 +24,7 @@ Can have fluid taken out or put in with Buckets, Glass Bottles (after 2.5), or t
 2.0
 
 # Tap
-<img align="right" width="auto" height="200" alt="image" src="https://github.com/user-attachments/assets/a93bc5e3-b16e-4b2e-8a07-a37a4317c68d" />
+<img align="right" width="auto" height="200" alt="Taps" title="Tap in both its ground and wall forms" src="https://github.com/user-attachments/assets/a93bc5e3-b16e-4b2e-8a07-a37a4317c68d" />
 
 The infinite water source made infinitely more compact! And you don't have to worry about accidentally scooping up the wrong bit of water.
 
