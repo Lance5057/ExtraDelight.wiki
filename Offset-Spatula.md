@@ -1,3 +1,4 @@
+<img align="right" width="auto" height="200" alt="Spatula GUI" title="The Offset Spatula GUI when you Shift+Right-Click on a Mixing Bowl" src="https://github.com/user-attachments/assets/c86dbe59-e9dd-4426-819d-2dc97aeddb92" />
 <img align="right" width="auto" height="200" alt="Offset Spatula" title="Iron Offset Spatula" src="https://github.com/user-attachments/assets/b77d1d90-a9d6-4a73-a459-3f9c0290ff27" />
 
 Your kitchen’s fairy godmother! A wave of this magic wand and your kitchen is re-styled.
@@ -16,3 +17,8 @@ The basic Chocolate blocks in all four types have six different styles available
 <img width="694" height="481" alt="Frosted Gingerbread Blocks" title="All 176 options for Frosted Gingerbread Blocks" src="https://github.com/user-attachments/assets/03ed1090-84be-447f-a1b9-c7acbe55ef06" />
 
 There are 11 styles of frosting available in all 16 colours.
+
+## Mixing Bowl
+<img width="898" height="330" alt="Mixing Bowls" title="The 48 styles available for the Mixing Bowl" src="https://github.com/user-attachments/assets/437d68d4-0c06-4402-9503-a4daaa1beb2a" />
+
+The Mixing Bowl is available in all 11 woods (including Bamboo), Glass, Stone, Iron, Gold, Copper, and all 16 shades of both regular and Glazed Terracotta.
