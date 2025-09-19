@@ -21,4 +21,8 @@ There are 11 styles of frosting available in all 16 colours.
 ## Mixing Bowl
 <img width="898" height="330" alt="Mixing Bowls" title="The 48 styles available for the Mixing Bowl" src="https://github.com/user-attachments/assets/437d68d4-0c06-4402-9503-a4daaa1beb2a" />
 
-The Mixing Bowl is available in all 11 woods (including Bamboo), Glass, Stone, Iron, Gold, Copper, and all 16 shades of both regular and Glazed Terracotta.
+The Mixing Bowl can be styled in all 11 woods (including Bamboo), Glass, Stone, Iron, Gold, Copper, and all 16 shades of both regular and Glazed Terracotta.
+
+## Mortar
+<img width="353" height="335" alt="Mortars" title="All 16 styles available for the Mortar" src="https://github.com/user-attachments/assets/2ce62a59-6d7a-4229-9464-5caa86e0b232" />
+The Mortar can be styled in Stone, Granite, Diorite, Andesite, Deepslate, Tuff, Sandstone, Red Sandstone, Prismarine, Netherrack, Basalt, BLackstone, End Stone, Bedrock, Amethyst, or Gilded Blackstone
