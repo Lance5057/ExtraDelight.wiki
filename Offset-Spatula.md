@@ -9,7 +9,7 @@ Works on frosted gingerbread and chocolate blocks to change the patterns, as wel
 1.2
 
 ## Bakeware/Trays
-<img width="1467" height="743" alt="Bakeware" title="The 7 styles for bakeware" src="https://github.com/user-attachments/assets/51b67c7c-dcba-4e26-b321-53f036b808a5" />
+<img width="100%" height="auto" alt="Bakeware" title="The 7 styles for bakeware" src="https://github.com/user-attachments/assets/51b67c7c-dcba-4e26-b321-53f036b808a5" />
 
 All bakeware/trays can be styled in a dark iron like the cauldron, Iron, Gold, Diamond, Netherite, Emerald, and Copper.
 
