@@ -1,7 +1,7 @@
 # Funnel
 <img align="right" width="auto" height="200" alt="Funnel" title="Funnel pointing down and to the side" src="https://github.com/user-attachments/assets/a5b6c45a-66b1-467a-bd3a-e9f886d95e81" />
 
-A hopper for fluids! Can drain **in** to the [Mixing Bowl](Mixing-Bowl), **out** of the [Mortar](Mortar), and **in and out** of a [Keg](#keg), [Jar](#jar), or [Chiller](Chiller). Or you can manually tip fluid in the top using a bucket or Jar. It will even pick up a fluid block (if one happens to be sitting on top of it) and spit it out the bottom if there is space.
+A hopper for fluids! Can drain **in** to the [Mixing Bowl](Mixing-Bowl), **out** of the [Mortar](Mortar), and **in and out** of a [Keg](#keg), [Jar](#jar), or [Chiller](Chiller). Or you can manually tip fluid in the top using a bucket or [Jar](#jar). It will even pick up a fluid block (if one happens to be sitting on top of it) and spit it out the bottom if there is space.
 
 ### Added in
 2.1
@@ -9,7 +9,7 @@ A hopper for fluids! Can drain **in** to the [Mixing Bowl](Mixing-Bowl), **out**
 # Jar
 <img align="right" width="auto" height="200" alt="Jar" title="Jar empty and part-full of Water" src="https://github.com/user-attachments/assets/bd47398f-1479-4efd-8fae-4c19be8e57c1" />
 
-A means of picking up less than (and up to) a bucket of a fluid. For example, it can be used to scoop fluid out of the Mortar and transfer it to the Mixing Bowl, or just place it down on a shelf.
+A means of picking up less than (and up to) a bucket of a fluid. For example, it can be used to scoop fluid out of the [Mortar](Mortar) and transfer it to the [Mixing Bowl](Mixing-Bowl), or just place it down on a shelf.
 
 ### Added in
 2.1
