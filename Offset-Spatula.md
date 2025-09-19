@@ -23,6 +23,10 @@ The basic Chocolate blocks in all four types have six different styles available
 
 The Evaporator can be styled in a dark iron like the Cauldron, Gold, Netherite, Copper, and Iron.
 
+## Fermentation Vat and Lid
+<img width="838" height="526" alt="Fermentation Vat and Lid" title="The 17 styles of Vat and Lid" src="https://github.com/user-attachments/assets/7732b2c2-cd99-4927-8881-d659dffdff05" />
+
+The Fermentation Vat and Lid can be styled in Copper, and all 16 colors of Terracotta.
 
 ## Frosted Gingerbread Blocks
 <img width="694" height="481" alt="Frosted Gingerbread Blocks" title="All 176 options for Frosted Gingerbread Blocks" src="https://github.com/user-attachments/assets/03ed1090-84be-447f-a1b9-c7acbe55ef06" />
