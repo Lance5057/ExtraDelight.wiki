@@ -8,6 +8,11 @@ Works on frosted gingerbread and chocolate blocks to change the patterns, as wel
 ### Added in
 1.2
 
+## Bar Mold
+<img width="285" height="283" alt="Bar Mold" title="Bar Mold styles" src="https://github.com/user-attachments/assets/d81b3004-48a9-4446-864c-3b685276be43" />
+
+The Bar Mold can be styled in a dark iron like the cauldron, Iron, Gold, Diamond, Netherite, Emerald, and Copper.
+
 ## Chocolate Blocks
 <img width="620" height="429" alt="Chocolate Blocks" title="The 6 different styles available for Blood, Dark, Milk and White Chocolate blocks" src="https://github.com/user-attachments/assets/0e04646f-d894-4656-8645-d6cd9ecc7f6a" />
 
