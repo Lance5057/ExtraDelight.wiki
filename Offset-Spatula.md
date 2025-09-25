@@ -33,6 +33,11 @@ The Fermentation Vat and Lid can be styled in Copper, and all 16 colors of Terra
 
 There are 11 styles of frosting available in all 16 colors.
 
+## Fruit Bowl
+<img width="auto" height="auto" alt="Fruit Bowl" title="The 48 options for the Fruit Bowl" src="https://github.com/user-attachments/assets/90d8601c-ab48-4660-b353-dfe16085bd31" />
+
+The Fruit Bowl can be styled in all 11 woods (including Bamboo), Glass, Stone, Iron, Gold, Copper, and all 16 shades of both regular and Glazed Terracotta.
+
 ## Mixing Bowl
 <img width="auto" height="auto" alt="Mixing Bowls" title="The 48 styles available for the Mixing Bowl" src="https://github.com/user-attachments/assets/437d68d4-0c06-4402-9503-a4daaa1beb2a" />
 
