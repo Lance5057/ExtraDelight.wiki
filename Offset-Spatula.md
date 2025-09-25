@@ -14,7 +14,7 @@ Works on frosted gingerbread and chocolate blocks to change the patterns, as wel
 All bakeware/trays can be styled in a dark iron like the cauldron, Iron, Gold, Diamond, Netherite, Emerald, and Copper.
 
 ## Chocolate Blocks
-<img width="620" height="429" alt="Chocolate Blocks" title="The 6 different styles available for Blood, Dark, Milk and White Chocolate blocks" src="https://github.com/user-attachments/assets/0e04646f-d894-4656-8645-d6cd9ecc7f6a" />
+<img width="auto" height="auto" alt="Chocolate Blocks" title="The 6 different styles available for Blood, Dark, Milk and White Chocolate blocks" src="https://github.com/user-attachments/assets/0e04646f-d894-4656-8645-d6cd9ecc7f6a" />
 
 The basic Chocolate blocks in all four types have six different styles available.
 
