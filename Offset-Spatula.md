@@ -9,7 +9,7 @@ Works on frosted gingerbread and chocolate blocks to change the patterns, as wel
 1.2
 
 ## Bakeware/Trays
-<img width="100%" height="auto" alt="Bakeware" title="The 7 styles for bakeware" src="https://github.com/user-attachments/assets/51b67c7c-dcba-4e26-b321-53f036b808a5" />
+<img width="auto" height="auto" alt="Bakeware" title="The 7 styles for bakeware" src="https://github.com/user-attachments/assets/51b67c7c-dcba-4e26-b321-53f036b808a5" />
 
 All bakeware/trays can be styled in a dark iron like the cauldron, Iron, Gold, Diamond, Netherite, Emerald, and Copper.
 
@@ -24,17 +24,17 @@ The basic Chocolate blocks in all four types have six different styles available
 The Evaporator can be styled in a dark iron like the Cauldron, Gold, Netherite, Copper, and Iron.
 
 ## Fermentation Vat and Lid
-<img width="838" height="526" alt="Fermentation Vat and Lid" title="The 17 styles of Vat and Lid" src="https://github.com/user-attachments/assets/7732b2c2-cd99-4927-8881-d659dffdff05" />
+<img width="auto" height="auto" alt="Fermentation Vat and Lid" title="The 17 styles of Vat and Lid" src="https://github.com/user-attachments/assets/7732b2c2-cd99-4927-8881-d659dffdff05" />
 
 The Fermentation Vat and Lid can be styled in Copper, and all 16 colors of Terracotta.
 
 ## Frosted Gingerbread Blocks
-<img width="694" height="481" alt="Frosted Gingerbread Blocks" title="All 176 options for Frosted Gingerbread Blocks" src="https://github.com/user-attachments/assets/03ed1090-84be-447f-a1b9-c7acbe55ef06" />
+<img width="auto" height="auto" alt="Frosted Gingerbread Blocks" title="All 176 options for Frosted Gingerbread Blocks" src="https://github.com/user-attachments/assets/03ed1090-84be-447f-a1b9-c7acbe55ef06" />
 
-There are 11 styles of frosting available in all 16 colours.
+There are 11 styles of frosting available in all 16 colors.
 
 ## Mixing Bowl
-<img width="898" height="330" alt="Mixing Bowls" title="The 48 styles available for the Mixing Bowl" src="https://github.com/user-attachments/assets/437d68d4-0c06-4402-9503-a4daaa1beb2a" />
+<img width="auto" height="auto" alt="Mixing Bowls" title="The 48 styles available for the Mixing Bowl" src="https://github.com/user-attachments/assets/437d68d4-0c06-4402-9503-a4daaa1beb2a" />
 
 The Mixing Bowl can be styled in all 11 woods (including Bamboo), Glass, Stone, Iron, Gold, Copper, and all 16 shades of both regular and Glazed Terracotta.
 
