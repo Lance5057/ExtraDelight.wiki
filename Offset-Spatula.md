@@ -13,6 +13,11 @@ Works on frosted gingerbread and chocolate blocks to change the patterns, as wel
 
 All bakeware/trays can be styled in a dark iron like the cauldron, Iron, Gold, Diamond, Netherite, Emerald, and Copper.
 
+## Baking Stone
+<img width="auto" height="auto" alt="Baking Stone" title="The 16 styles available for the Baking Stone" src="https://github.com/user-attachments/assets/c37888fc-475e-4191-9bdd-72067c787a43" />
+
+The Baking Stone can be styled in Stone, Granite, Diorite, Andesite, Deepslate, Tuff, Sandstone, Red Sandstone, Prismarine, Netherrack, Basalt, Blackstone, End Stone, Bedrock, Amethyst, or Gilded Blackstone.
+
 ## Chocolate Blocks
 <img width="auto" height="auto" alt="Chocolate Blocks" title="The 6 different styles available for Blood, Dark, Milk and White Chocolate blocks" src="https://github.com/user-attachments/assets/0e04646f-d894-4656-8645-d6cd9ecc7f6a" />
 
@@ -46,4 +51,4 @@ The Mixing Bowl can be styled in all 11 woods (including Bamboo), Glass, Stone, 
 ## Mortar
 <img width="353" height="335" alt="Mortars" title="All 16 styles available for the Mortar" src="https://github.com/user-attachments/assets/2ce62a59-6d7a-4229-9464-5caa86e0b232" />
 
-The Mortar can be styled in Stone, Granite, Diorite, Andesite, Deepslate, Tuff, Sandstone, Red Sandstone, Prismarine, Netherrack, Basalt, Blackstone, End Stone, Bedrock, Amethyst, or Gilded Blackstone
+The Mortar can be styled in Stone, Granite, Diorite, Andesite, Deepslate, Tuff, Sandstone, Red Sandstone, Prismarine, Netherrack, Basalt, Blackstone, End Stone, Bedrock, Amethyst, or Gilded Blackstone.
