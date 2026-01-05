@@ -1,5 +1,3 @@
-# Bacon and Egg Pie
-
 ## Recipe
 ### Ingredients:
 * 1 raw porkchop
