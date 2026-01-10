@@ -155,6 +155,14 @@
 				</ul>
 			</details>
 		</li>
+                <li>
+			<details>
+				<summary><a href="Ingredients">Ingredients</a></summary>
+				<ul>
+					<li><a href="Butter">Butter</a></li>
+				</ul>
+			</details>
+		</li>
 		<li>
 			<details>
 				<summary><a href="Other-Foods">Other Foods</a></summary>
