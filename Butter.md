@@ -12,4 +12,4 @@
 1. Whisk again to get 1 butter. Restores 2 hunger points when eaten.
 
 ## Used in:
-[Apple Crisp](https://github.com/Lance5057/ExtraDelight/wiki/Apple_Crisp), 
+* [Apple Crisp](https://github.com/Lance5057/ExtraDelight/wiki/Apple_Crisp)
