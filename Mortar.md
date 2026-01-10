@@ -4,6 +4,8 @@ Used to crush ingredients to get at the goodness inside - your first step toward
 
 Will require its trusty partner - the [Pestle](Utensils#Pestle).
 
+Some items, when ground in the Mortar, produce liquid. To collect it, use a bottle, jar, or bucket. Bottles hold 250mB only, buckets hold 1000mB only, and jars hold everything in between. Liquid must be collected before grinding other things in the mortar, or the other grindings won't work.
+
 ### Added in
 1.0
 
@@ -18,7 +20,7 @@ Will require its trusty partner - the [Pestle](Utensils#Pestle).
 * Cooking Oil
 * Cornmeal
 * Dyes - the Mortar can make all dyes the same as the Farmer's Delight Cutting Board, i.e. at a slightly higher rate than in the vanilla Crafting Table
-* Flour
+* [Flour](https://github.com/Lance5057/ExtraDelight/wiki/Flour)
 * Ground Cinnamon
 * Ground Coffee
 * Mashed Soybeans
