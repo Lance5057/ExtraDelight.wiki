@@ -1,4 +1,4 @@
-## Recipe
+## In-Game Recipe
 ### Ingredients:
 * 1 coffee cherries
 * 1 milk bottle
