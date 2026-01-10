@@ -12,4 +12,4 @@
 Also, the oil must be collected before grinding other things in the mortar, or they won't work.
 
 ## Used in:
-[Apple Crisp](https://github.com/Lance5057/ExtraDelight/wiki/Apple_Crisp), 
+[Apple Crisp](https://github.com/Lance5057/ExtraDelight/wiki/Apple-Crisp), 
