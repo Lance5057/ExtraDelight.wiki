@@ -5,13 +5,13 @@
 * 1 sugar
 * Ice (for chilling)
 ### Equipment:
-Drying rack
-Stove
-Mortar & pestle
-1 bottle
-1 bowl
-Chiller
-Crafting table
+* Drying rack
+* Stove
+* Mortar & pestle
+* 1 bottle
+* 1 bowl
+* Chiller
+* Crafting table
 
 ### Directions: 
 1. Dry the coffee cherries on a drying rack to get green coffee.
