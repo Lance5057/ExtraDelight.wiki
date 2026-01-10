@@ -147,6 +147,14 @@
 				</ul>
 			</details>
 		</li>
+                <li>
+			<details>
+				<summary><a href="Beverages">Beverages</a></summary>
+				<ul>
+					<li><a href="Affogato">Affogato</a></li>
+				</ul>
+			</details>
+		</li>
 		<li>
 			<details>
 				<summary><a href="Other-Foods">Other Foods</a></summary>
