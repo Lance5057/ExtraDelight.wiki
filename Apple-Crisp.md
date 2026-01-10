@@ -1,4 +1,4 @@
-## Recipe
+## In-Game Recipe
 ### Ingredients:
 * 2 wheat seeds
 * 1 sugar
