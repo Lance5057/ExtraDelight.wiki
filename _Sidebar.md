@@ -169,7 +169,7 @@
 				<summary><a href="Other-Foods">Other Foods</a></summary>
 				<ul>
 					<li><a href="Creamed-Corn">Creamed Corn</a></li>
-                                        <li><a href="Alfredo Pasta"><Alfredo Pasta</a></li>
+                                        <li><a href="Alfredo Pasta">Alfredo Pasta</a></li>
 				</ul>
 			</details>
 		</li>
