@@ -132,7 +132,7 @@
 					<li><a href="Milk-Tart">Milk Tart</a></li>
 					<li><a href="Mississippi-Mud-Pie">Mississippi Mud Pie</a></li>
 					<li><a href="Grasshopper Pie">Quiche</a></li>
-					<li><a href="Bacon-Egg-Pie">Bacon and Egg Pie</a></li>
+					<li><a href="Bacon-and-Egg-Pie">Bacon and Egg Pie</a></li>
 					<li><a href="Steak-Onion-Pie">Steak and Pickled Onion Pie</a></li>
 					<li><a href="Lemon-Meringue-Pie">Lemon Meringue Pie</a></li>
 					<li><a href="Key-Lime-Pie">Key Lime Pie</a></li>
