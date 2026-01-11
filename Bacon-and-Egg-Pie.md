@@ -2,7 +2,7 @@
 ### Ingredients:
 * 1 raw porkchop
 * 3 wheat seeds
-* 1 butter
+* 1 [butter](Butter)
 * 1 milk bottles
 * 3 eggs
 ### Equipment:
