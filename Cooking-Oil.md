@@ -1,5 +1,4 @@
 ## In-Game Recipes
-## Method 1
 ### Ingredients: 
 * Any seeds
 ### Materials:
@@ -9,7 +8,7 @@
 1. Grind the seeds in the mortar.
 2. Collect the oil with your vessel of choice*.
 
-## Extra Notes:
+### Extra Notes:
 *50mB of oil per seeds ground, except Sunflower Seeds which yield 250mB per seeds. <br>
 Small amounts of oil may not be visible in the mortar, but it's still there.
 
